@@ -69,7 +69,7 @@ Cuando una contraseña tiene 8 o más caracteres y utiliza el conjunto completo 
 1. **Tamaño del alfabeto**: El programa utiliza 87 caracteres diferentes
 2. **Combinaciones posibles**: Para una contraseña de longitud n, hay 87^n combinaciones posibles
 3. **Crecimiento exponencial**: 
-   - 4 caracteres: ~57 millones de combinaciones
+   - 4 caracteres: ~57 millones de combinaciones[text](analisis_grafico.py)
    - 6 caracteres: ~4.3 mil millones de combinaciones
    - 8 caracteres: ~2.7 × 10^15 combinaciones (2.7 cuatrillones)
 

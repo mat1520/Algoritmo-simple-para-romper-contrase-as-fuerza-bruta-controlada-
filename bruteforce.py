@@ -1,7 +1,7 @@
 import itertools
 import time
 
-def fuerza_bruta(contrasenia, long_max=12):
+def fuerza_bruta(contrasenia, long_max=8):
     alphabet = "abcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()-_=+[]{};:,.<>?/|"
     attempts = 0
     
