@@ -14,7 +14,6 @@ def fuerza_bruta(contrasenia, long_max=8):
                 return intento_s, attempts
     return None, attempts
 
-
 contrasenia = input("Ingresa la contraseña: ")
 
 start_time = time.time()
