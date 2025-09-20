@@ -1,5 +1,8 @@
 # Algoritmo Simple para Romper Contraseñas - Fuerza Bruta Controlada
 
+
+### Actividad Practica: FUNDAMENTOS DE LA SEGURIDAD DE LOS SISTEMAS INFORMATICOS Y DE LA INFORMACION
+
 Este programa implementa un algoritmo de fuerza bruta para encontrar contraseñas mediante la generación sistemática de todas las combinaciones posibles de caracteres.
 
 ## Descripción
@@ -30,6 +33,58 @@ python bruteforce.py
 
 3. El programa solicitará que ingreses la contraseña a encontrar
 4. Presiona Enter y el programa comenzará la búsqueda
+
+## Tests Unitarios
+
+Tambien decidi agregar `test_bruteforce.py` que contiene pruebas unitarias para medir el rendimiento de la función de fuerza bruta. Estos tests evalúan:
+
+- **Número de intentos**: Cuántas combinaciones se probaron antes de encontrar la contraseña
+- **Tiempo de ejecución**: Cuánto tiempo toma crackear cada contraseña
+- **Verificación de resultados**: Confirma que la función encuentra correctamente las contraseñas
+
+### Ejecutar los tests
+
+```bash
+python test_bruteforce.py
+```
+
+### Contraseñas de prueba incluidas
+
+Los tests evalúan las siguientes contraseñas:
+- `"1234"` - Contraseña de 4 caracteres numéricos
+- `"abc"` - Contraseña de 3 caracteres alfabéticos
+- `"abcd"` - Contraseña de 4 caracteres alfabéticos
+- `"acb1@"` - Contraseña de 5 caracteres mixtos (letras + número + símbolo)
+
+### Ejemplo de salida de tests
+
+```
+Longitud 1...
+Longitud 2...
+Longitud 3...
+Longitud 4...
+Contraseña '1234' encontrada en 19971542 intentos
+.Longitud 1...
+Longitud 2...
+Longitud 3...
+Contraseña 'abc' encontrada en 8102 intentos
+.Longitud 1...
+Longitud 2...
+Longitud 3...
+Longitud 4...
+Contraseña 'abcd' encontrada en 721082 intentos
+.Longitud 1...
+Longitud 2...
+Longitud 3...
+Longitud 4...
+Longitud 5...
+Contraseña 'acb1@' encontrada en 64875546 intentos
+.
+----------------------------------------------------------------------
+Ran 4 tests in 7.549s
+
+OK
+```
 
 ## Ejemplos de salida
 
@@ -69,7 +124,7 @@ Cuando una contraseña tiene 8 o más caracteres y utiliza el conjunto completo 
 1. **Tamaño del alfabeto**: El programa utiliza 87 caracteres diferentes
 2. **Combinaciones posibles**: Para una contraseña de longitud n, hay 87^n combinaciones posibles
 3. **Crecimiento exponencial**: 
-   - 4 caracteres: ~57 millones de combinaciones[text](analisis_grafico.py)
+   - 4 caracteres: ~57 millones de combinaciones
    - 6 caracteres: ~4.3 mil millones de combinaciones
    - 8 caracteres: ~2.7 × 10^15 combinaciones (2.7 cuatrillones)
 
@@ -81,8 +136,3 @@ Cuando una contraseña tiene 8 o más caracteres y utiliza el conjunto completo 
 
 Para contraseñas de 8+ caracteres con caracteres complejos:
 - **8 caracteres**: Días o semanas (dependiendo del hardware)
-
-### Limitaciones del Enfoque
-1. **Escalabilidad**: El algoritmo de fuerza bruta no es práctico para contraseñas seguras
-2. **Recursos computacionales**: Requiere cantidades masivas de procesamiento
-3. **Tiempo**: Se vuelve inviable para uso real
