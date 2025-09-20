@@ -86,6 +86,59 @@ Ran 4 tests in 7.549s
 OK
 ```
 
+## Análisis Gráfico de Rendimiento
+
+Se incluye un análisis visual que muestra cómo crece el tiempo de ejecución y el número de intentos conforme aumenta la longitud y complejidad de las contraseñas.
+
+### Generar las gráficas
+
+Para generar las gráficas de análisis, ejecuta:
+
+```bash
+python crear_graficas.py
+```
+
+### Resultados del Análisis
+
+**Datos obtenidos en las pruebas:**
+
+| Contraseña | Longitud | Tiempo (segundos) | Intentos |
+|------------|----------|-------------------|----------|
+| `a` | 1 | 0.0000 | 1 |
+| `12` | 2 | 0.0003 | 2,521 |
+| `abc` | 3 | 0.0006 | 8,102 |
+| `abcd` | 4 | 0.0703 | 721,082 |
+| `1234` | 4 | 1.8894 | 19,971,542 |
+| `acb1@` | 5 | 6.1012 | 64,875,546 |
+
+### Gráficas Generadas
+
+#### 1. Tiempo vs Longitud de Contraseña
+![Análisis Tiempo vs Longitud](analisis_tiempo_longitud.png)
+
+Esta gráfica muestra:
+- **Izquierda**: Cómo aumenta el tiempo de ejecución con la longitud
+- **Derecha**: Cómo crece exponencialmente el número de intentos (escala logarítmica)
+
+#### 2. Comparación por Tipo de Contraseña
+![Comparación de Contraseñas](comparacion_passwords.png)
+
+Compara los tiempos de ejecución entre diferentes tipos de contraseñas del mismo proyecto.
+
+#### 3. Crecimiento Exponencial
+![Crecimiento Exponencial](crecimiento_exponencial.png)
+
+Visualiza claramente el crecimiento exponencial del número de intentos conforme aumenta la longitud.
+
+### Conclusiones del Análisis
+
+🔍 **Hallazgos principales:**
+
+1. **Crecimiento exponencial**: El tiempo NO crece linealmente, sino exponencialmente
+2. **Impacto de símbolos**: Los símbolos especiales (`@`) aumentan drásticamente la complejidad
+3. **Diferencia entre tipos**: `1234` (números) vs `abcd` (letras) - ambos de 4 caracteres pero muy diferentes tiempos
+4. **Escalabilidad**: Una contraseña de solo 5 caracteres mixtos ya requiere +64 millones de intentos
+
 ## Ejemplos de salida
 
 ### Ejemplo 1: Contraseña simple

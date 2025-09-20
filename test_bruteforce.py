@@ -1,3 +1,5 @@
+#ARCHIVO PARA HACER PRUEBAS UNITARIAS DE LA FUNCION DE FUERZA BRUTA PARA APLICAR EN EL ANALISIS DE TIEMPO Y LONGITUD DE CONTRASEÑA
+
 import unittest # Importar el modulo unittest para crear pruebas unitarias de la funcion de que esta creada en bruteforce.py
 from bruteforce import fuerza_bruta
 
